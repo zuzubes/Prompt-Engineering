@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "Bash(ls -la /Users/muditairan/Desktop/Week2-lab2/Prompt-Engineering/; find /Users/muditairan/Desktop/Week2-lab2 -iname \"*.ipynb\" 2>/dev/null)",
+      "Read(//Users/muditairan/Desktop/Week2-lab2/**)",
+      "Bash(python3 -c \"import jupyter\")",
+      "Bash(pip show *)",
+      "Bash(jupyter nbconvert *)",
+      "Bash(md5 prompt_engineering_lab.ipynb)",
+      "Bash(python3 -c \"import openai, dotenv; print\\('openai', openai.__version__\\); print\\('dotenv ok'\\)\")",
+      "Bash(python3 -c \"import jupyter_core; print\\('jupyter ok'\\)\")",
+      "Bash(python3 -c \"import sys; print\\(sys.executable\\)\")",
+      "Bash(/opt/anaconda3/bin/python3 -c \"import openai; print\\('anaconda openai', openai.__version__\\)\")"
+    ]
+  }
+}
